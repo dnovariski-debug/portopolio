@@ -1,0 +1,213 @@
+<!doctype html>
+
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Pesona Gunung Canggah & Tampomas</title>
+  <meta name="description" content="Website informasi wisata Gunung Canggah & Tampomas - jalur, fasilitas, galeri, dan kontak basecamp.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--green:#2f7a4d;--brown:#7a4f2f;--muted:#6b6b6b;--bg:#f6f6f4}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter, Arial, Helvetica, sans-serif;background:var(--bg);color:#222}
+    header{background:linear-gradient(180deg, rgba(47,122,77,0.95), rgba(122,79,47,0.9));color:white;padding:28px 18px}
+    .container{max-width:1100px;margin:0 auto;padding:18px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .brand h1{margin:0;font-size:20px}
+    nav{margin-top:12px}
+    nav a{color:rgba(255,255,255,0.9);text-decoration:none;margin-right:18px;font-weight:600}.hero{display:grid;grid-template-columns:1fr;gap:18px;align-items:center;padding:28px 0}
+.hero .intro{background:rgba(255,255,255,0.06);padding:18px;border-radius:12px}
+.hero h2{margin:0 0 8px 0;font-size:28px}
+.btn{display:inline-block;padding:10px 16px;border-radius:10px;background:var(--brown);color:white;text-decoration:none;font-weight:600;transition:all .2s}
+.btn:hover{background:#8a5b36;transform:scale(1.03)}
+
+section.card{background:white;border-radius:12px;padding:18px;margin:18px 0;box-shadow:0 6px 18px rgba(30,30,30,0.06)}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.meta{color:var(--muted);font-size:14px}
+.features li{margin-bottom:8px}
+
+.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.gallery-grid img{width:100%;height:160px;object-fit:cover;border-radius:8px;cursor:pointer;transition:transform .2s}
+.gallery-grid img:hover{transform:scale(1.03)}
+
+.map-wrap{height:320px;border-radius:10px;overflow:hidden}
+iframe{width:100%;height:100%;border:0}
+
+footer{padding:18px;text-align:center;color:var(--muted);font-size:14px}
+
+@media(max-width:880px){.grid-2{grid-template-columns:1fr}.gallery-grid{grid-template-columns:repeat(2,1fr)}.brand h1{font-size:18px}}
+@media(max-width:520px){.gallery-grid{grid-template-columns:1fr}.hero h2{font-size:22px}}
+
+.modal{position:fixed;inset:0;background:rgba(0,0,0,0.7);display:flex;align-items:center;justify-content:center;padding:20px;z-index:1000;visibility:hidden;opacity:0;transition:opacity .18s}
+.modal.show{visibility:visible;opacity:1}
+.modal img{max-width:95%;max-height:90%;border-radius:8px}
+.close-x{position:absolute;right:22px;top:20px;color:white;font-size:28px;cursor:pointer}
+
+/* Animasi untuk ulasan */
+.review{background:#fafafa;padding:10px;border-radius:8px;margin-top:10px;opacity:0;transform:translateY(10px);transition:all .3s ease-in-out}
+.review.show{opacity:1;transform:translateY(0)}
+
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="brand">
+        <div style="width:56px;height:56px;border-radius:10px;background:rgba(255,255,255,0.08);display:flex;align-items:center;justify-content:center;font-weight:700">PG</div>
+        <div>
+          <h1>Pesona Gunung Canggah &amp; Tampomas</h1>
+          <div class="meta">Website oleh Davis Nova Riski — Kelas XII-7</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#beranda">Beranda</a>
+        <a href="#profil">Profil</a>
+        <a href="#destinasi">Destinasi</a>
+        <a href="#galeri">Galeri</a>
+        <a href="#kontak">Kontak</a>
+      </nav>
+    </div>
+  </header>  <main class="container">
+    <section id="beranda" class="hero">
+      <div class="intro">
+        <h2>Selamat datang di Pesona Gunung Canggah &amp; Tampomas</h2>
+        <p>Website ini memberikan informasi lokasi, jalur pendakian, fasilitas, dan tips bagi pendaki serta wisatawan yang ingin mengeksplorasi keindahan alam Jawa Barat.</p>
+        <p><a class="btn" href="#destinasi">Lihat Destinasi</a></p>
+      </div>
+    </section><section id="profil" class="card">
+  <h3>Profil Singkat</h3>
+  <p>Gunung Canggah dan Gunung Tampomas adalah destinasi alam populer di Jawa Barat. Website ini bertujuan memberi informasi akurat, mempromosikan pariwisata lokal, dan membantu pengunjung merencanakan pendakian yang aman.</p>
+  <div class="grid-2" style="margin-top:12px">
+    <div>
+      <h4>Gunung Canggah</h4>
+      <div class="meta">Lokasi: Kabupaten Subang, Jawa Barat</div>
+      <ul class="features">
+        <li><strong>Daya tarik:</strong> Suasana alami, hutan asri, cocok untuk hiking ringan & camping.</li>
+        <li><strong>Ketinggian:</strong> ±1.200 mdpl</li>
+        <li><strong>Fasilitas:</strong> Area parkir, warung sederhana, jalur trekking, spot camping.</li>
+        <li><strong>Tips:</strong> Gunakan alas kaki nyaman; jalur licin saat hujan.</li>
+      </ul>
+    </div>
+    <div>
+      <h4>Gunung Tampomas</h4>
+      <div class="meta">Lokasi: Kabupaten Sumedang, Jawa Barat</div>
+      <ul class="features">
+        <li><strong>Daya tarik:</strong> Panorama kawah/puncak dan kota Sumedang.</li>
+        <li><strong>Ketinggian:</strong> ±1.684 mdpl</li>
+        <li><strong>Fasilitas:</strong> Pos pendakian, jalur resmi, area camping, warung di basecamp.</li>
+        <li><strong>Tips:</strong> Disarankan mendaki pagi atau sore untuk sunrise/sunset.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="destinasi" class="card">
+  <h3>Destinasi &amp; Fasilitas</h3>
+  <p>Informasi jalur pendakian resmi, fasilitas, dan keamanan. Pastikan cek kondisi cuaca dan membawa perlengkapan yang sesuai sebelum mendaki.</p>
+  <div style="display:grid;grid-template-columns:2fr 1fr;gap:14px;margin-top:12px">
+    <div>
+      <h4>Jalur &amp; Rekomendasi</h4>
+      <p><strong>Gunung Canggah:</strong> Cocok untuk pendaki pemula yang ingin pengalaman hiking singkat dan camping. Rute utama didominasi trek tanah dan akar pohon. Perkiraan waktu pendakian 3–5 jam.</p>
+      <p><strong>Gunung Tampomas:</strong> Rute lebih menantang dengan pemandangan panorama di puncak. Tersedia pos pendakian dan basecamp. Perkiraan waktu pendakian 4–7 jam.</p>
+    </div>
+    <div>
+      <h4>Fasilitas Khusus</h4>
+      <ul>
+        <li>Area parkir &amp; warung sederhana di basecamp.</li>
+        <li>Peta jalur (unduh di bawah).</li>
+        <li>Kolom ulasan pendaki &amp; informasi kontak pengelola basecamp.</li>
+      </ul>
+      <a class="btn" href="https://example.com/peta-canggah-tampomas.pdf" target="_blank">📥 Unduh Peta Jalur Pendakian (PDF)</a>
+    </div>
+  </div>
+  <div style="margin-top:16px">
+    <h4>Peta Lokasi (Pratinjau)</h4>
+    <div class="map-wrap">
+      <iframe src="https://www.google.com/maps?q=Gunung+Canggah&output=embed" title="Peta Gunung Canggah"></iframe>
+    </div>
+  </div>
+</section>
+
+<section id="galeri" class="card">
+  <h3>Galeri Foto</h3>
+  <p>Kumpulan foto panorama puncak dan jalur pendakian. Klik gambar untuk memperbesar.</p>
+  <div class="gallery-grid" style="margin-top:12px">
+    <img src="canggah.jpg" alt="Gunung Canggah" data-full="https://via.placeholder.com/1200x800?text=Canggah+1">
+    <img src="tampomas.jpg" alt="Gunung Tampomas" data-full="https://via.placeholder.com/1200x800?text=Tampomas+1">
+  </div>
+</section>
+
+<section id="kontak" class="card">
+  <h3>Kontak &amp; Ulasan Pendaki</h3>
+  <p>Hubungi pengelola basecamp atau tinggalkan ulasan pengalaman pendakianmu.</p>
+
+  <div class="grid-2" style="align-items:start">
+    <div>
+      <form id="reviewForm">
+        <label>Nama<br><input type="text" id="reviewName" style="width:100%;padding:8px;border-radius:6px;border:1px solid #ddd;margin-top:6px" required></label>
+        <label style="display:block;margin-top:10px">Ulasan<br><textarea id="reviewText" rows="5" style="width:100%;padding:8px;border-radius:6px;border:1px solid #ddd;margin-top:6px" required></textarea></label>
+        <p style="margin-top:10px"><button type="submit" class="btn">Kirim Ulasan</button></p>
+      </form>
+      <div id="reviewsList"></div>
+    </div>
+    <div>
+      <h4>Informasi Basecamp (Contoh)</h4>
+      <p class="meta">Alamat: Basecamp Gunung Canggah / Tampomas (cek lokasi &amp; hubungi pengelola setempat untuk detail).</p>
+    </div>
+  </div>
+</section>
+
+  </main>  <footer>
+    <div class="container">
+      <div>© 2025 Pesona Gunung Canggah &amp; Tampomas — dibuat oleh Davis Nova Riski</div>
+    </div>
+  </footer>  <div id="modal" class="modal" role="dialog" aria-hidden="true">
+    <div class="close-x" id="closeModal">✕</div>
+    <img id="modalImg" src="" alt="Preview">
+  </div>  <script>
+    // Modal galeri
+    document.querySelectorAll('.gallery-grid img').forEach(img => {
+      img.addEventListener('click', () => {
+        const src = img.getAttribute('data-full') || img.src;
+        const modal = document.getElementById('modal');
+        document.getElementById('modalImg').src = src;
+        modal.classList.add('show');
+        modal.setAttribute('aria-hidden','false');
+      });
+    });
+    document.getElementById('closeModal').addEventListener('click', ()=>{
+      const modal = document.getElementById('modal');
+      modal.classList.remove('show');
+      modal.setAttribute('aria-hidden','true');
+    });
+    document.getElementById('modal').addEventListener('click',(e)=>{
+      if(e.target.id==='modal'){
+        e.currentTarget.classList.remove('show');
+        e.currentTarget.setAttribute('aria-hidden','true');
+      }
+    });
+
+    // Form ulasan dinamis
+    const reviewForm = document.getElementById('reviewForm');
+    const reviewsList = document.getElementById('reviewsList');
+
+    reviewForm.addEventListener('submit', function(e){
+      e.preventDefault();
+      const name = document.getElementById('reviewName').value.trim();
+      const text = document.getElementById('reviewText').value.trim();
+      if(!name || !text) return;
+
+      const div = document.createElement('div');
+      div.className = 'review';
+      div.innerHTML = `<p><strong>${name}</strong> — ${text}</p>`;
+      reviewsList.prepend(div);
+
+      setTimeout(()=>div.classList.add('show'), 100);
+
+      reviewForm.reset();
+    });
+  </script></body>
+</html>
